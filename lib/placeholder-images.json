@@ -1,0 +1,166 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A smiling female farmer holding a basket of fresh vegetables in a lush green field.",
+      "imageUrl": "https://images.unsplash.com/photo-1620200423728-9c3f87358239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmRpYW4lMjBmZW1hbGUlMjBmYXJtZXJ8ZW58MHx8fHwxNzYzMTAwNTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian farmer"
+    },
+    {
+      "id": "hero-2",
+      "description": "Tractor plowing a field at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1590001372353-4999716673a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmFjdG9yJTIwc3Vuc2V0fGVufDB8fHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tractor sunset"
+    },
+    {
+      "id": "hero-3",
+      "description": "Hands holding fresh produce",
+      "imageUrl": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMHByb2R1Y2V8ZW58MHx8fHwxNzYzMDQ2MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh produce"
+    },
+    {
+      "id": "ad-slide-1",
+      "description": "A top-down view of a variety of colorful fresh vegetables on a rustic table.",
+      "imageUrl": "https://images.unsplash.com/photo-1518843875459-f738682238a6?q=80&w=1920&h=600&fit=crop",
+      "imageHint": "fresh vegetables"
+    },
+    {
+      "id": "ad-slide-2",
+      "description": "Wide shot of a variety of colorful fresh fruits.",
+      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=1920&h=600&fit=crop",
+      "imageHint": "colorful fruits"
+    },
+    {
+      "id": "ad-slide-3",
+      "description": "A block of fresh paneer cheese with herbs and spices.",
+      "imageUrl": "https://images.unsplash.com/photo-1589733973995-42f389020478?q=80&w=1920&h=600&fit=crop",
+      "imageHint": "fresh paneer"
+    },
+    {
+      "id": "product-1",
+      "description": "Fresh red tomatoes",
+      "imageUrl": "https://images.unsplash.com/photo-1683008952520-1e32a56a4f40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcmVzaCUyMHRvbWF0b2VzfGVufDB8fHx8fDE3NjI5Mzg1NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh tomatoes"
+    },
+    {
+      "id": "product-2",
+      "description": "Potatoes in a basket",
+      "imageUrl": "https://images.unsplash.com/photo-1594885270227-c61f9bc1383d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMHBvdGF0b2VzfGVufDB8fHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh potatoes"
+    },
+    {
+      "id": "product-3",
+      "description": "Onions",
+      "imageUrl": "https://images.unsplash.com/photo-1741517480859-cc010cff7e6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMG9uaW9uc3xlbnwwfHx8fDE3NjMwMzUxMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh onions"
+    },
+    {
+      "id": "product-4",
+      "description": "Carrots",
+      "imageUrl": "https://images.unsplash.com/photo-1741518359356-623aa8385826?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmVzaCUyMGNhcnJvdHN8ZW58MHx8fHwxNzYzMDI3MTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh carrots"
+    },
+    {
+      "id": "product-5",
+      "description": "Wheat grains",
+      "imageUrl": "https://images.unsplash.com/photo-1713272195609-93ca51c20062?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aGVhdCUyMGdyYWluc3xlbnwwfHx8fDE3NjI5NTkwOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat grains"
+    },
+    {
+      "id": "product-6",
+      "description": "Rice grains",
+      "imageUrl": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaWNlJTIwZ3JhaW5zfGVufDB8fHx8fDE3NjI5NTQxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice grains"
+    },
+    {
+      "id": "product-7",
+      "description": "Corn cobs",
+      "imageUrl": "https://images.unsplash.com/photo-1757332914764-ca5a484c5fe1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3JuJTIwY29ic3xlbnwwfHx8fDE3NjMwMjM1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn cobs"
+    },
+    {
+      "id": "product-8",
+      "description": "Fresh milk in a can",
+      "imageUrl": "https://images.unsplash.com/photo-1658933931773-02229359c2b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmcmVzaCUyMG1pbGt8ZW58MHx8fHwxNzYzMDUxMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh milk"
+    },
+    {
+      "id": "product-9",
+      "description": "Apples",
+      "imageUrl": "https://images.unsplash.com/photo-1603189864361-0cc65b5ecd3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMGFwcGxlc3xlbnwwfHx8fDE3NjMwMjcxNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh apples"
+    },
+    {
+      "id": "product-10",
+      "description": "Bananas",
+      "imageUrl": "https://images.unsplash.com/photo-1727079582228-acc2a1b6e1e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMGJhbmFuYXN8ZW58MHx8fHwxNzYzMDUxMDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh bananas"
+    },
+    {
+      "id": "land-1",
+      "description": "Lush green agricultural land",
+      "imageUrl": "https://images.unsplash.com/photo-1720302776375-65bba365e15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhZ3JpY3VsdHVyYWwlMjBsYW5kfGVufDB8fHx8MTc2MzAzMDM2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "agricultural land"
+    },
+    {
+      "id": "land-2",
+      "description": "Dry land ready for cultivation",
+      "imageUrl": "https://images.unsplash.com/photo-1728915613070-176b2176c2ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYXJyZW4lMjBsYW5kfGVufDB8fHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barren land"
+    },
+    {
+      "id": "land-3",
+      "description": "Farmland with irrigation system",
+      "imageUrl": "https://images.unsplash.com/photo-1622353133218-825cfebb6444?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpcnJpZ2F0ZWQlMjBmYXJtbGFuZHxlbnwwfHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "irrigated farmland"
+    },
+    {
+      "id": "job-1",
+      "description": "Farm workers harvesting crops",
+      "imageUrl": "https://images.unsplash.com/photo-1605673349798-5580680c4dea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtJTIwd29ya2Vyc3xlbnwwfHx8fDE3NjMwNDUwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm workers"
+    },
+    {
+      "id": "job-2",
+      "description": "Person driving a tractor",
+      "imageUrl": "https://images.unsplash.com/photo-1719773200336-d147d33a274a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmFjdG9yJTIwZHJpdmVyfGVufDB8fHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tractor driver"
+    },
+    {
+      "id": "kyc-document",
+      "description": "Stylized image of documents",
+      "imageUrl": "https://images.unsplash.com/photo-1696952384817-3d09eb983833?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9jdW1lbnQlMjBwYXBlcnxlbnwwfHx8fDE3NjMwMjE0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document paper"
+    },
+    {
+      "id": "wallet-icon",
+      "description": "Icon representing a digital wallet",
+      "imageUrl": "https://images.unsplash.com/photo-1614260937041-bf8d795cf0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YWxsZXQlMjBtb25leXxlbnwwfHx8fDE3NjMwNTEwOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallet money"
+    },
+    {
+      "id": "invoice-icon",
+      "description": "An icon representing an invoice or bill",
+      "imageUrl": "https://images.unsplash.com/photo-1696831519501-e4a0515a9a2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnZvaWNlJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzYyOTk3MDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "invoice document"
+    },
+    {
+      "id": "farm-field-bg",
+      "description": "A beautiful green farm field under a blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1422493757035-1e5e03968f95?q=80&w=1920",
+      "imageHint": "farm field"
+    },
+    {
+      "id": "blog-sustainable-farming",
+      "description": "Rows of green saplings growing in a field, representing sustainable agriculture.",
+      "imageUrl": "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?q=80&w=1080",
+      "imageHint": "sustainable farming"
+    },
+    {
+      "id": "blog-monsoon-crops",
+      "description": "Lush green rice paddies during the monsoon season.",
+      "imageUrl": "https://images.unsplash.com/photo-1530018369389-3d1266595d80?q=80&w=1080",
+      "imageHint": "monsoon crops"
+    }
+  ]
+}
